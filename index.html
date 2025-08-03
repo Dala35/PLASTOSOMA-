@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>PLASTOSOMA | Projeto de Reciclagem Inteligente</title>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #f4fdf4;
+      color: #333;
+    }
+    header {
+      background: #1f8a63;
+      color: white;
+      padding: 2rem;
+      text-align: center;
+    }
+    section {
+      padding: 2rem;
+    }
+    .hero {
+      background: #e6f7ec;
+      padding: 2rem;
+      border-radius: 8px;
+    }
+    .hero h1 {
+      font-size: 2rem;
+      color: #1f8a63;
+    }
+    .button {
+      display: inline-block;
+      margin-top: 1rem;
+      padding: 0.7rem 1.5rem;
+      background: #1f8a63;
+      color: white;
+      text-decoration: none;
+      border-radius: 5px;
+    }
+    canvas {
+      max-width: 100%;
+    }
+    footer {
+      text-align: center;
+      padding: 1rem;
+      background: #1f8a63;
+      color: white;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>PLASTOSOMA</h1>
+    <p>Licenciamento de Soluções Inteligentes para Reciclagem de Plásticos</p>
+  </header>
+
+  <section class="hero">
+    <h1>Sobre o Projeto</h1>
+    <p><strong>PLASTOSOMA</strong> é uma solução desenvolvida para transformar resíduos plásticos em novos recursos através de técnicas de <strong>bioengenharia, reciclagem criativa</strong> e mobilização comunitária.</p>
+    <p>O projeto foi concebido por <strong>Dala De Carvalho</strong> com aplicação direta em empresas como a Refriango, garantindo impacto ambiental e novas oportunidades de mercado.</p>
+    <a class="button" href="mailto:dala.cure.os@gmail.com">Contactar para Licenciamento</a>
+  </section>
+
+  <section>
+    <h2>Impacto Ambiental e Financeiro Estimado</h2>
+    <canvas id="impactoChart"></canvas>
+  </section>
+
+  <section>
+    <h2>Vantagens para a Empresa</h2>
+    <ul>
+      <li>✔ Redução de custos com descarte de resíduos</li>
+      <li>✔ Geração de produtos reutilizáveis e comercializáveis</li>
+      <li>✔ Reforço da imagem corporativa sustentável</li>
+      <li>✔ Acesso a programas de incentivos ecológicos</li>
+    </ul>
+  </section>
+
+  <footer>
+    &copy; 2025 PLASTOSOMA | Desenvolvido por Dala De Carvalho ✊🏽
+  </footer>
+
+  <script>
+    const ctx = document.getElementById('impactoChart').getContext('2d');
+    new Chart(ctx, {
+      type: 'bar',
+      data: {
+        labels: ['2025', '2026', '2027'],
+        datasets: [
+          {
+            label: 'Toneladas de Plástico Reciclado',
+            data: [120, 240, 360],
+            backgroundColor: '#1f8a63'
+          },
+          {
+            label: 'KZ Economizados (em milhões)',
+            data: [10, 25, 40],
+            backgroundColor: '#56c496'
+          }
+        ]
+      },
+      options: {
+        responsive: true,
+        plugins: {
+          legend: {
+            position: 'bottom'
+          },
+          title: {
+            display: true,
+            text: 'Projeção Ambiental e Financeira'
+          }
+        }
+      }
+    });
+  </script>
+
+</body>
+</html>
